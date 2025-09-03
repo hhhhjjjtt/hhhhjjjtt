@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+- 🌱 I’m currently learning FPGA designes and embedded softwares
 <!--
 **hhhhjjjtt/hhhhjjjtt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
